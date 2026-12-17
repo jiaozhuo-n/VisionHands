@@ -1,0 +1,10 @@
+# 版本已锁定并验证兼容（Python 3.12 环境）
+# 注意：mediapipe 需 <1.0 才有 solutions.hands API；
+#       opencv 4.x 与 numpy 1.x 配套，避免版本冲突
+opencv-python==4.10.0.84
+mediapipe==0.10.21
+pyautogui>=0.9.54
+numpy==1.26.4
+pycaw>=20240210
+comtypes>=1.2.0
+
